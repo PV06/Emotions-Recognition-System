@@ -1,6 +1,3 @@
-# Emotions-Recognition-System
-Detects emotion from facial expressions, voice tone, and heart-rate input. If any parameter crosses a threshold, the system triggers a voice alert.
-
 # Emotion Recognition and Regulation System
 
 An AI-driven system that detects human emotions through facial expressions, voice tone, and (optional) heart rate monitoring designed to identify emotional spikes and provide real-time feedback using speech alerts.
